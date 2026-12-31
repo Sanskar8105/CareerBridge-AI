@@ -1,0 +1,32 @@
+{
+  "Data Analyst": {
+    "description": "Turn raw data into insights using SQL, Excel, statistics and dashboards.",
+    "skills": {"Python": 3, "SQL": 4, "Excel": 4, "Statistics": 3, "Data Visualization": 4, "Communication": 4, "Problem Solving": 3},
+    "project": "Sales data analysis dashboard (clean a CSV, query with SQL, visualize trends)"
+  },
+  "Data Scientist": {
+    "description": "Build predictive models and extract knowledge from large datasets.",
+    "skills": {"Python": 5, "SQL": 3, "Statistics": 4, "Machine Learning": 4, "Data Visualization": 3, "Problem Solving": 4, "Communication": 3},
+    "project": "Predict student placement outcomes with a classification model and report accuracy honestly"
+  },
+  "Full Stack Developer": {
+    "description": "Build complete web applications, from the user interface to the database.",
+    "skills": {"JavaScript": 4, "React": 4, "Node.js": 4, "HTML/CSS": 4, "Databases": 3, "Git": 3, "Problem Solving": 4},
+    "project": "Job-tracker web app with login, REST API and a database"
+  },
+  "Mobile App Developer": {
+    "description": "Create Android and iOS apps with modern cross-platform tools.",
+    "skills": {"JavaScript": 4, "React": 3, "Mobile Development": 4, "Git": 3, "Databases": 2, "UI Design": 3, "Problem Solving": 3},
+    "project": "Habit-tracker mobile app with offline storage and a backend sync"
+  },
+  "Cybersecurity Analyst": {
+    "description": "Protect systems and data by finding and fixing security weaknesses.",
+    "skills": {"Networking": 4, "Security Basics": 4, "Python": 3, "Linux": 3, "Problem Solving": 4, "Communication": 3},
+    "project": "Home-lab vulnerability scan with a written risk report"
+  },
+  "UI/UX Designer": {
+    "description": "Design usable, attractive interfaces based on user research.",
+    "skills": {"UI Design": 4, "HTML/CSS": 3, "Communication": 4, "Problem Solving": 3, "Data Visualization": 2},
+    "project": "Redesign an existing app: research, wireframes, prototype and usability test"
+  }
+}

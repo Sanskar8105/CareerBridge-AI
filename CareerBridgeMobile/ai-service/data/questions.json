@@ -1,0 +1,154 @@
+{
+  "Python": [
+    {"d":1,"q":"Which keyword defines a function in Python?","o":["func","def","function","lambda only"],"a":1,"e":"Functions are defined with def."},
+    {"d":1,"q":"What does len([1,2,3]) return?","o":["2","3","4","Error"],"a":1,"e":"len counts items: 3."},
+    {"d":2,"q":"What is the output of [x*x for x in range(3)]?","o":["[0, 1, 4]","[1, 4, 9]","[0, 1, 2]","[0, 2, 4]"],"a":0,"e":"range(3) is 0,1,2 so squares are 0,1,4."},
+    {"d":2,"q":"Which type is immutable?","o":["list","dict","tuple","set"],"a":2,"e":"Tuples cannot be changed after creation."},
+    {"d":3,"q":"What does a generator function use to produce values lazily?","o":["return","yield","break","pass"],"a":1,"e":"yield pauses the function and returns a value."},
+    {"d":3,"q":"What is the risk of def f(x, items=[]): ?","o":["Syntax error","The default list is shared between calls","items becomes a tuple","Nothing"],"a":1,"e":"Mutable default arguments persist across calls."}
+  ],
+  "SQL": [
+    {"d":1,"q":"Which clause filters rows before grouping?","o":["HAVING","WHERE","ORDER BY","LIMIT"],"a":1,"e":"WHERE filters rows; HAVING filters groups."},
+    {"d":1,"q":"Which statement reads data from a table?","o":["GET","SELECT","FETCH TABLE","READ"],"a":1,"e":"SELECT retrieves rows."},
+    {"d":2,"q":"Which JOIN keeps all rows from the left table?","o":["INNER JOIN","LEFT JOIN","CROSS JOIN","SELF JOIN only"],"a":1,"e":"LEFT JOIN keeps every left row, with NULLs when there is no match."},
+    {"d":2,"q":"What does COUNT(*) count?","o":["Non-null values of one column","All rows","Distinct rows","Columns"],"a":1,"e":"COUNT(*) counts all rows in the group."},
+    {"d":3,"q":"Which is true about a window function like ROW_NUMBER() OVER (...)?","o":["It collapses rows like GROUP BY","It adds a value per row without collapsing rows","It only works with JOIN","It deletes duplicates"],"a":1,"e":"Window functions compute over a set of rows but keep each row."},
+    {"d":3,"q":"What does an index mainly improve?","o":["Disk size","Read/lookup speed","Write speed always","Column naming"],"a":1,"e":"Indexes speed up lookups at some cost to writes."}
+  ],
+  "Excel": [
+    {"d":1,"q":"Which formula adds cells A1 to A5?","o":["=ADD(A1:A5)","=SUM(A1:A5)","=TOTAL(A1,A5)","=PLUS(A1:A5)"],"a":1,"e":"SUM adds a range."},
+    {"d":1,"q":"What does $A$1 mean?","o":["Relative reference","Absolute reference","Named range","Error"],"a":1,"e":"Dollar signs lock the row and column."},
+    {"d":2,"q":"Which function looks up a value in the first column of a table?","o":["VLOOKUP","SUMIF","CONCAT","ROUND"],"a":0,"e":"VLOOKUP searches the first column of a range."},
+    {"d":2,"q":"What is a PivotTable used for?","o":["Spell checking","Summarizing and regrouping data","Encrypting a sheet","Printing"],"a":1,"e":"Pivots summarize large data quickly."},
+    {"d":3,"q":"Which is generally safer than VLOOKUP when columns may be inserted?","o":["INDEX/MATCH or XLOOKUP","SUM","TEXT","Merge cells"],"a":0,"e":"They do not rely on a fixed column number."},
+    {"d":3,"q":"What does =IFERROR(A1/B1,0) do?","o":["Returns 0 if the division errors","Always returns 0","Rounds the result","Hides column B"],"a":0,"e":"IFERROR substitutes a value when the formula errors."}
+  ],
+  "Statistics": [
+    {"d":1,"q":"Which is a measure of central tendency?","o":["Variance","Median","Range","Standard deviation"],"a":1,"e":"Mean, median and mode describe the centre."},
+    {"d":1,"q":"The mean of 2, 4, 6 is?","o":["3","4","5","6"],"a":1,"e":"(2+4+6)/3 = 4."},
+    {"d":2,"q":"What does standard deviation measure?","o":["Spread of data","Middle value","Most common value","Sample size"],"a":0,"e":"It measures how spread out values are."},
+    {"d":2,"q":"A p-value below 0.05 usually means?","o":["The null hypothesis is proven false","The result is unlikely under the null hypothesis","The effect is large","The sample is biased"],"a":1,"e":"It indicates data unlikely if the null were true; it is not proof."},
+    {"d":3,"q":"Correlation between two variables implies?","o":["Causation","No relationship","Not necessarily causation","Identical distributions"],"a":2,"e":"Correlation alone does not establish causation."},
+    {"d":3,"q":"What does the Central Limit Theorem say?","o":["Sample means tend toward a normal distribution as n grows","All data is normal","Median equals mean","Variance is zero"],"a":0,"e":"Sampling distribution of the mean approaches normal."}
+  ],
+  "Data Visualization": [
+    {"d":1,"q":"Which chart best shows a trend over time?","o":["Pie chart","Line chart","Scatter of names","Word list"],"a":1,"e":"Line charts show change across time."},
+    {"d":1,"q":"A bar chart is best for?","o":["Comparing categories","Showing GPS routes","Showing code","Encrypting data"],"a":0,"e":"Bars compare values across categories."},
+    {"d":2,"q":"What is a common problem with 3D pie charts?","o":["They distort perceived sizes","They load slowly only","They need Python","They cannot have labels"],"a":0,"e":"3D effects distort the visual comparison."},
+    {"d":2,"q":"A scatter plot shows?","o":["Relationship between two numeric variables","Parts of a whole","Hierarchy","Flow of time only"],"a":0,"e":"Each point is a pair of values."},
+    {"d":3,"q":"Truncating a bar chart's y-axis (not starting at zero) can?","o":["Exaggerate differences","Hide all data","Improve accuracy","Change the data"],"a":0,"e":"It visually exaggerates differences between bars."},
+    {"d":3,"q":"Best colour choice for colour-blind accessibility?","o":["Red vs green only","Colour plus shape or labels","Many similar hues","Rainbow gradient"],"a":1,"e":"Do not rely on colour alone."}
+  ],
+  "Machine Learning": [
+    {"d":1,"q":"Supervised learning uses?","o":["Labeled data","Only unlabeled data","No data","Only images"],"a":0,"e":"Supervised models learn from labeled examples."},
+    {"d":1,"q":"Which is a classification task?","o":["Predicting house price","Predicting spam or not spam","Predicting temperature","Predicting salary"],"a":1,"e":"Classification predicts categories."},
+    {"d":2,"q":"Overfitting means the model?","o":["Performs well on training data but poorly on new data","Is too small","Has no features","Trains too fast"],"a":0,"e":"It memorizes training noise."},
+    {"d":2,"q":"Why split data into train and test sets?","o":["To estimate performance on unseen data","To make training faster","To remove outliers","To label data"],"a":0,"e":"The test set simulates new data."},
+    {"d":3,"q":"Accuracy can mislead when?","o":["Classes are highly imbalanced","Data is clean","Model is linear","There are many features"],"a":0,"e":"A model predicting the majority class can look accurate."},
+    {"d":3,"q":"What does regularization do?","o":["Penalizes complexity to reduce overfitting","Increases the learning rate","Removes labels","Adds more rows"],"a":0,"e":"It discourages overly complex models."}
+  ],
+  "JavaScript": [
+    {"d":1,"q":"Which keyword declares a block-scoped variable?","o":["var","let","def","dim"],"a":1,"e":"let and const are block-scoped."},
+    {"d":1,"q":"What is typeof null?","o":["'null'","'object'","'undefined'","'number'"],"a":1,"e":"A historical quirk: typeof null is 'object'."},
+    {"d":2,"q":"What does [1,2,3].map(x => x*2) return?","o":["[2,4,6]","[1,2,3]","6","undefined"],"a":0,"e":"map returns a new array."},
+    {"d":2,"q":"Which compares value without type coercion?","o":["==","===","=","!="],"a":1,"e":"=== is strict equality."},
+    {"d":3,"q":"What does await do inside an async function?","o":["Pauses until the promise settles","Creates a thread","Blocks the whole page","Cancels the promise"],"a":0,"e":"It suspends that function, not the event loop."},
+    {"d":3,"q":"A closure is?","o":["A function that remembers variables from its outer scope","A loop","A class","A syntax error"],"a":0,"e":"Functions keep access to their defining scope."}
+  ],
+  "React": [
+    {"d":1,"q":"What is JSX?","o":["A syntax extension that looks like HTML in JavaScript","A database","A CSS tool","A server"],"a":0,"e":"JSX describes UI inside JavaScript."},
+    {"d":1,"q":"Which hook adds state to a function component?","o":["useState","useFetch","useClass","useVar"],"a":0,"e":"useState stores local state."},
+    {"d":2,"q":"What triggers a re-render?","o":["State or prop changes","Editing CSS","Console logs","Comments"],"a":0,"e":"React re-renders on state or props changes."},
+    {"d":2,"q":"Why do list items need a key?","o":["Helps React identify items between renders","Styles them","Sorts them","Required by HTML"],"a":0,"e":"Keys help reconcile list changes."},
+    {"d":3,"q":"useEffect(() => {...}, []) runs?","o":["After the first render only","On every render","Never","Before render"],"a":0,"e":"An empty dependency array runs once on mount."},
+    {"d":3,"q":"What is the purpose of useMemo?","o":["Cache an expensive computed value between renders","Fetch data","Create context","Handle events"],"a":0,"e":"It memoizes computations."}
+  ],
+  "Node.js": [
+    {"d":1,"q":"Node.js runs JavaScript on?","o":["The server using V8","Only browsers","Only mobile","A database"],"a":0,"e":"Node uses the V8 engine outside the browser."},
+    {"d":1,"q":"Which command installs a package?","o":["npm install","npm get","node add","npm run"],"a":0,"e":"npm install adds dependencies."},
+    {"d":2,"q":"Express middleware is?","o":["A function with access to req, res and next","A database","A template","A CSS file"],"a":0,"e":"Middleware runs in the request pipeline."},
+    {"d":2,"q":"Which status code means 'Not Found'?","o":["200","404","500","301"],"a":1,"e":"404 is Not Found."},
+    {"d":3,"q":"Node's event loop lets it?","o":["Handle many I/O operations without blocking","Run multi-threaded CPU work by default","Compile code","Avoid callbacks"],"a":0,"e":"Non-blocking I/O is Node's core model."},
+    {"d":3,"q":"Where should secrets like API keys live?","o":["Environment variables, not committed to git","In the source code","In README","In the URL"],"a":0,"e":"Keep secrets out of version control."}
+  ],
+  "HTML/CSS": [
+    {"d":1,"q":"Which tag creates a hyperlink?","o":["<a>","<link>","<href>","<url>"],"a":0,"e":"The anchor tag <a> makes links."},
+    {"d":1,"q":"Which CSS property changes text colour?","o":["font-color","color","text-style","foreground"],"a":1,"e":"color sets text colour."},
+    {"d":2,"q":"Which display value enables Flexbox?","o":["flex","block","inline","table"],"a":0,"e":"display:flex creates a flex container."},
+    {"d":2,"q":"What does the box model include?","o":["Content, padding, border, margin","Only content","Only margin","Only border"],"a":0,"e":"All four make up an element's box."},
+    {"d":3,"q":"Which is best for responsive layouts?","o":["Media queries and relative units","Fixed pixel widths everywhere","Tables","Inline styles"],"a":0,"e":"Responsive design adapts to screen size."},
+    {"d":3,"q":"Why use semantic tags like <nav> and <main>?","o":["Accessibility and SEO","They run faster","They add colour","They are required"],"a":0,"e":"Semantics help assistive tech and search engines."}
+  ],
+  "Databases": [
+    {"d":1,"q":"A primary key?","o":["Uniquely identifies each row","Stores passwords","Sorts rows","Is optional text"],"a":0,"e":"Primary keys uniquely identify records."},
+    {"d":1,"q":"MongoDB is a?","o":["Document (NoSQL) database","Spreadsheet","Browser","Compiler"],"a":0,"e":"MongoDB stores JSON-like documents."},
+    {"d":2,"q":"A foreign key?","o":["References a key in another table","Encrypts data","Deletes rows","Is a view"],"a":0,"e":"It links tables."},
+    {"d":2,"q":"Normalization aims to?","o":["Reduce data redundancy","Increase file size","Remove keys","Hide data"],"a":0,"e":"It organizes data to avoid duplication."},
+    {"d":3,"q":"ACID transactions guarantee?","o":["Atomicity, Consistency, Isolation, Durability","Speed only","Free storage","No indexes"],"a":0,"e":"ACID describes reliable transactions."},
+    {"d":3,"q":"Which helps prevent SQL injection?","o":["Parameterized queries","String concatenation","Longer passwords only","Disabling indexes"],"a":0,"e":"Parameters separate code from data."}
+  ],
+  "Git": [
+    {"d":1,"q":"Which command saves staged changes to history?","o":["git commit","git push","git clone","git init"],"a":0,"e":"commit records a snapshot."},
+    {"d":1,"q":"git clone does what?","o":["Copies a repository","Deletes a branch","Merges code","Undoes commits"],"a":0,"e":"Clone copies a remote repo locally."},
+    {"d":2,"q":"What does git branch help with?","o":["Parallel lines of work","Compressing files","Installing packages","Hosting"],"a":0,"e":"Branches isolate work."},
+    {"d":2,"q":"git pull is roughly?","o":["fetch + merge","commit + push","init + add","stash + drop"],"a":0,"e":"Pull fetches then integrates remote changes."},
+    {"d":3,"q":"A merge conflict happens when?","o":["Two changes touch the same lines","Git is offline","A file is empty","A branch is new"],"a":0,"e":"Git cannot auto-combine overlapping edits."},
+    {"d":3,"q":"What does git rebase do?","o":["Replays commits onto a new base","Deletes history on remote automatically","Creates a tag","Clones a repo"],"a":0,"e":"It rewrites commits on top of another base."}
+  ],
+  "Mobile Development": [
+    {"d":1,"q":"React Native lets you build?","o":["Native mobile apps using JavaScript/React","Only websites","Only desktop apps","Databases"],"a":0,"e":"It renders native components from React code."},
+    {"d":1,"q":"Which component scrolls a long list efficiently?","o":["FlatList","Text","Image","Button"],"a":0,"e":"FlatList virtualizes long lists."},
+    {"d":2,"q":"What is Expo?","o":["A toolchain and platform for React Native","A database","A CSS framework","An OS"],"a":0,"e":"Expo simplifies RN development."},
+    {"d":2,"q":"AsyncStorage is used to?","o":["Persist small data locally","Render UI","Send push to servers","Compile code"],"a":0,"e":"It is key-value storage on device."},
+    {"d":3,"q":"Why avoid heavy work on the UI thread?","o":["It causes dropped frames and jank","It uses more colours","It breaks Git","It is illegal"],"a":0,"e":"Blocking the UI thread freezes interactions."},
+    {"d":3,"q":"Request permissions at?","o":["The moment the feature is needed, with context","App install only","Never","Every launch"],"a":0,"e":"Contextual prompts improve trust and grant rates."}
+  ],
+  "UI Design": [
+    {"d":1,"q":"Good colour contrast is important for?","o":["Readability and accessibility","File size","Speed","Animations"],"a":0,"e":"Low contrast hurts readability."},
+    {"d":1,"q":"A wireframe is?","o":["A low-fidelity layout sketch","Final art","A database schema","A test"],"a":0,"e":"Wireframes outline structure."},
+    {"d":2,"q":"The principle of visual hierarchy means?","o":["Guiding attention using size, colour and position","Using one font size","Hiding navigation","Random layout"],"a":0,"e":"Hierarchy shows what matters first."},
+    {"d":2,"q":"Minimum recommended touch target size is about?","o":["44-48 px/dp","10 px","200 px","Any size"],"a":0,"e":"Small targets are hard to tap."},
+    {"d":3,"q":"What is a design system?","o":["Shared components, tokens and guidelines","A single mockup","A code compiler","A logo"],"a":0,"e":"It keeps design consistent at scale."},
+    {"d":3,"q":"Usability testing aims to?","o":["Observe real users to find friction","Check server speed","Write copy","Pick colours"],"a":0,"e":"Watch users to find problems."}
+  ],
+  "Networking": [
+    {"d":1,"q":"What does an IP address identify?","o":["A device on a network","A website's colour","A file type","A password"],"a":0,"e":"IP addresses locate devices."},
+    {"d":1,"q":"HTTP's default port is?","o":["80","22","443","25"],"a":0,"e":"HTTP uses 80; HTTPS uses 443."},
+    {"d":2,"q":"DNS does what?","o":["Maps domain names to IP addresses","Encrypts traffic","Assigns MAC addresses","Blocks ports"],"a":0,"e":"DNS resolves names to IPs."},
+    {"d":2,"q":"TCP differs from UDP by being?","o":["Connection-oriented and reliable","Faster and lossy only","Wireless only","Encrypted"],"a":0,"e":"TCP guarantees ordered delivery."},
+    {"d":3,"q":"What does a subnet mask do?","o":["Separates network and host portions of an IP","Encrypts packets","Sets Wi-Fi password","Routes email"],"a":0,"e":"It defines the network boundary."},
+    {"d":3,"q":"What does NAT do?","o":["Translates private addresses to public ones","Encrypts DNS","Assigns domain names","Scans for malware"],"a":0,"e":"NAT lets many devices share one public IP."}
+  ],
+  "Security Basics": [
+    {"d":1,"q":"What makes a password strong?","o":["Length and uniqueness","Using your name","Short and memorable","Birthdate"],"a":0,"e":"Long, unique passwords resist guessing."},
+    {"d":1,"q":"Phishing is?","o":["Tricking people into revealing information","A network cable","A firewall","A backup"],"a":0,"e":"Social engineering via fake messages."},
+    {"d":2,"q":"What does 2FA add?","o":["A second proof of identity","Faster login","More storage","Password hints"],"a":0,"e":"It requires a second factor."},
+    {"d":2,"q":"HTTPS provides?","o":["Encrypted traffic between client and server","Faster pages","Free hosting","Ad blocking"],"a":0,"e":"TLS encrypts the connection."},
+    {"d":3,"q":"SQL injection is prevented best by?","o":["Parameterized queries","Hiding the login page","Using HTTP","Longer URLs"],"a":0,"e":"Never build queries by string concatenation."},
+    {"d":3,"q":"The principle of least privilege means?","o":["Give only the access needed","Give admin to everyone","No passwords","Share accounts"],"a":0,"e":"Minimize permissions to reduce damage."}
+  ],
+  "Linux": [
+    {"d":1,"q":"Which command lists files?","o":["ls","cd","rm","pwd"],"a":0,"e":"ls lists directory contents."},
+    {"d":1,"q":"pwd prints?","o":["The current directory","Your password","Processes","Disk space"],"a":0,"e":"Print working directory."},
+    {"d":2,"q":"chmod is used to?","o":["Change file permissions","Change owner name","Copy files","Search text"],"a":0,"e":"chmod modifies permission bits."},
+    {"d":2,"q":"grep does what?","o":["Searches text for patterns","Compresses files","Lists users","Restarts services"],"a":0,"e":"grep filters lines matching a pattern."},
+    {"d":3,"q":"What does the pipe | do?","o":["Sends one command's output to another's input","Deletes output","Runs in background","Creates a file"],"a":0,"e":"Pipes chain commands."},
+    {"d":3,"q":"sudo does what?","o":["Runs a command with elevated privileges","Shuts down","Updates the kernel","Lists sudoers only"],"a":0,"e":"It executes as another user, typically root."}
+  ],
+  "Communication": [
+    {"d":1,"q":"In a team meeting you don't understand a task. Best action?","o":["Ask a clarifying question","Stay silent and guess","Blame the manager","Skip the task"],"a":0,"e":"Clarifying early prevents rework."},
+    {"d":1,"q":"A good status update is?","o":["Clear, brief and specific","Long and vague","Only emojis","Delayed"],"a":0,"e":"Concise specifics help teammates."},
+    {"d":2,"q":"When explaining a technical idea to a non-technical person you should?","o":["Use analogies and avoid jargon","Use more jargon","Speak faster","Send a code dump"],"a":0,"e":"Adapt language to the audience."},
+    {"d":2,"q":"Receiving critical feedback, the best response is?","o":["Listen, clarify and act","Argue immediately","Ignore it","Complain publicly"],"a":0,"e":"Feedback is useful input."},
+    {"d":3,"q":"You will miss a deadline. Best action?","o":["Tell stakeholders early with a new plan","Say nothing until the day","Rush and hide bugs","Blame others"],"a":0,"e":"Early honest updates build trust."},
+    {"d":3,"q":"A good README should include?","o":["What it is, how to run it, and how to use it","Only the author's name","Only screenshots","Nothing"],"a":0,"e":"Docs help others use your work."}
+  ],
+  "Problem Solving": [
+    {"d":1,"q":"First step when facing a new problem?","o":["Understand it and its constraints","Write code immediately","Copy a solution","Give up"],"a":0,"e":"Clarify before solving."},
+    {"d":1,"q":"What is the next number: 2, 4, 8, 16, ?","o":["24","30","32","34"],"a":2,"e":"Each term doubles."},
+    {"d":2,"q":"Breaking a big problem into smaller parts is called?","o":["Decomposition","Compilation","Recursion only","Encryption"],"a":0,"e":"Decomposition simplifies complexity."},
+    {"d":2,"q":"Time complexity of looping once over n items is?","o":["O(n)","O(1)","O(n^2)","O(log n)"],"a":0,"e":"One pass is linear."},
+    {"d":3,"q":"Binary search needs the data to be?","o":["Sorted","Unique","Numeric only","Small"],"a":0,"e":"It halves a sorted range each step."},
+    {"d":3,"q":"A hash map gives average lookup time of?","o":["O(1)","O(n)","O(n^2)","O(log n) always"],"a":0,"e":"Hashing gives constant average lookups."}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "Python": "freeCodeCamp Python course; Kaggle Learn: Python",
+  "SQL": "Mode SQL Tutorial; SQLBolt; practice on LeetCode SQL",
+  "Excel": "Microsoft Excel training; pivot tables and lookup functions",
+  "Statistics": "Khan Academy Statistics; StatQuest videos",
+  "Data Visualization": "Kaggle Learn: Data Visualization; Power BI or Tableau Public",
+  "Machine Learning": "Andrew Ng's Machine Learning course; scikit-learn documentation",
+  "JavaScript": "javascript.info; freeCodeCamp JavaScript algorithms",
+  "React": "Official React docs (react.dev); build 2 small apps",
+  "Node.js": "Node.js official guides; build a REST API with Express",
+  "HTML/CSS": "MDN Web Docs; Flexbox and Grid practice",
+  "Databases": "PostgreSQL or MongoDB basics; design a schema for a project",
+  "Git": "Pro Git book (chapters 1-3); practice on GitHub",
+  "Mobile Development": "Expo documentation; React Native docs",
+  "UI Design": "Figma tutorials; Refactoring UI",
+  "Networking": "Cisco Networking Basics; Professor Messer Network+ videos",
+  "Security Basics": "TryHackMe beginner paths; OWASP Top 10",
+  "Linux": "Linux Journey; practice in a virtual machine",
+  "Communication": "Present a project demo; write a clear README",
+  "Problem Solving": "Practice 3 DSA problems a week on LeetCode or HackerRank"
+}

@@ -1,0 +1,369 @@
+{
+ "Python": {
+  "youtube": [
+   "Python for beginners full course",
+   "Python practice problems walkthrough"
+  ],
+  "apps": [
+   {
+    "name": "SoloLearn",
+    "url": "https://www.sololearn.com",
+    "note": "Mobile coding lessons and quizzes"
+   },
+   {
+    "name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "note": "Short hands-on courses"
+   },
+   {
+    "name": "Mimo",
+    "url": "https://mimo.org",
+    "note": "Bite-size coding lessons on your phone"
+   }
+  ]
+ },
+ "SQL": {
+  "youtube": [
+   "SQL tutorial for beginners",
+   "SQL joins explained"
+  ],
+  "apps": [
+   {
+    "name": "SQLBolt",
+    "url": "https://sqlbolt.com",
+    "note": "Interactive SQL lessons"
+   },
+   {
+    "name": "LeetCode",
+    "url": "https://leetcode.com/problemset/",
+    "note": "Daily practice problems"
+   },
+   {
+    "name": "Mimo",
+    "url": "https://mimo.org",
+    "note": "Bite-size coding lessons on your phone"
+   }
+  ]
+ },
+ "Excel": {
+  "youtube": [
+   "Excel tutorial for data analysis",
+   "Excel pivot tables and XLOOKUP"
+  ],
+  "apps": [
+   {
+    "name": "Microsoft Excel app",
+    "url": "https://www.microsoft.com/microsoft-365/excel",
+    "note": "Practice on your phone"
+   },
+   {
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "note": "Free structured courses"
+   }
+  ]
+ },
+ "Statistics": {
+  "youtube": [
+   "StatQuest statistics fundamentals",
+   "Statistics for data science"
+  ],
+  "apps": [
+   {
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "note": "Free structured courses"
+   },
+   {
+    "name": "Brilliant",
+    "url": "https://brilliant.org",
+    "note": "Interactive problem solving"
+   }
+  ]
+ },
+ "Data Visualization": {
+  "youtube": [
+   "Data visualization tutorial",
+   "Power BI dashboard tutorial"
+  ],
+  "apps": [
+   {
+    "name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "note": "Short hands-on courses"
+   },
+   {
+    "name": "Tableau Public",
+    "url": "https://public.tableau.com",
+    "note": "Build and share dashboards"
+   }
+  ]
+ },
+ "Machine Learning": {
+  "youtube": [
+   "Machine learning for beginners",
+   "scikit-learn tutorial"
+  ],
+  "apps": [
+   {
+    "name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "note": "Short hands-on courses"
+   },
+   {
+    "name": "Coursera",
+    "url": "https://www.coursera.org",
+    "note": "Andrew Ng's ML courses"
+   }
+  ]
+ },
+ "JavaScript": {
+  "youtube": [
+   "JavaScript crash course",
+   "JavaScript async await explained"
+  ],
+  "apps": [
+   {
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn",
+    "note": "Free interactive lessons"
+   },
+   {
+    "name": "SoloLearn",
+    "url": "https://www.sololearn.com",
+    "note": "Mobile coding lessons and quizzes"
+   },
+   {
+    "name": "Mimo",
+    "url": "https://mimo.org",
+    "note": "Bite-size coding lessons on your phone"
+   }
+  ]
+ },
+ "React": {
+  "youtube": [
+   "React tutorial for beginners",
+   "React hooks explained"
+  ],
+  "apps": [
+   {
+    "name": "react.dev Learn",
+    "url": "https://react.dev/learn",
+    "note": "Official interactive docs"
+   },
+   {
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn",
+    "note": "Free interactive lessons"
+   }
+  ]
+ },
+ "Node.js": {
+  "youtube": [
+   "Node.js and Express tutorial",
+   "Build a REST API with Node.js"
+  ],
+  "apps": [
+   {
+    "name": "Node.js Learn",
+    "url": "https://nodejs.org/en/learn",
+    "note": "Official guides"
+   },
+   {
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn",
+    "note": "Free interactive lessons"
+   }
+  ]
+ },
+ "HTML/CSS": {
+  "youtube": [
+   "HTML and CSS full course",
+   "CSS flexbox and grid tutorial"
+  ],
+  "apps": [
+   {
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "note": "The reference for web tech"
+   },
+   {
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn",
+    "note": "Free interactive lessons"
+   },
+   {
+    "name": "Mimo",
+    "url": "https://mimo.org",
+    "note": "Bite-size coding lessons on your phone"
+   }
+  ]
+ },
+ "Databases": {
+  "youtube": [
+   "Database design tutorial",
+   "MongoDB crash course"
+  ],
+  "apps": [
+   {
+    "name": "MongoDB University",
+    "url": "https://learn.mongodb.com",
+    "note": "Free database courses"
+   },
+   {
+    "name": "SQLBolt",
+    "url": "https://sqlbolt.com",
+    "note": "Interactive SQL lessons"
+   }
+  ]
+ },
+ "Git": {
+  "youtube": [
+   "Git and GitHub for beginners",
+   "Git branching and merging explained"
+  ],
+  "apps": [
+   {
+    "name": "Learn Git Branching",
+    "url": "https://learngitbranching.js.org",
+    "note": "Visual interactive Git"
+   },
+   {
+    "name": "GitHub Skills",
+    "url": "https://skills.github.com",
+    "note": "Hands-on GitHub courses"
+   }
+  ]
+ },
+ "Mobile Development": {
+  "youtube": [
+   "React Native Expo tutorial",
+   "React Native navigation tutorial"
+  ],
+  "apps": [
+   {
+    "name": "Expo Docs",
+    "url": "https://docs.expo.dev",
+    "note": "Official guides"
+   },
+   {
+    "name": "React Native Docs",
+    "url": "https://reactnative.dev/docs/getting-started",
+    "note": "Official docs"
+   }
+  ]
+ },
+ "UI Design": {
+  "youtube": [
+   "Figma tutorial for beginners",
+   "UI design principles"
+  ],
+  "apps": [
+   {
+    "name": "Figma",
+    "url": "https://www.figma.com",
+    "note": "Design and prototype"
+   },
+   {
+    "name": "Refactoring UI",
+    "url": "https://www.refactoringui.com",
+    "note": "Practical design tips"
+   }
+  ]
+ },
+ "Networking": {
+  "youtube": [
+   "Computer networking full course",
+   "Professor Messer Network+"
+  ],
+  "apps": [
+   {
+    "name": "Cisco Networking Academy",
+    "url": "https://www.netacad.com",
+    "note": "Free intro courses"
+   },
+   {
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "note": "Free structured courses"
+   }
+  ]
+ },
+ "Security Basics": {
+  "youtube": [
+   "Cybersecurity for beginners",
+   "OWASP Top 10 explained"
+  ],
+  "apps": [
+   {
+    "name": "TryHackMe",
+    "url": "https://tryhackme.com",
+    "note": "Guided hands-on security rooms"
+   },
+   {
+    "name": "OWASP",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "note": "Top 10 web risks"
+   }
+  ]
+ },
+ "Linux": {
+  "youtube": [
+   "Linux command line for beginners",
+   "Linux terminal tutorial"
+  ],
+  "apps": [
+   {
+    "name": "Linux Journey",
+    "url": "https://linuxjourney.com",
+    "note": "Step-by-step Linux lessons"
+   },
+   {
+    "name": "OverTheWire Bandit",
+    "url": "https://overthewire.org/wargames/bandit/",
+    "note": "Learn Linux by playing"
+   }
+  ]
+ },
+ "Communication": {
+  "youtube": [
+   "How to give a technical presentation",
+   "How to write a good README"
+  ],
+  "apps": [
+   {
+    "name": "TED",
+    "url": "https://www.ted.com/talks",
+    "note": "Learn from great speakers"
+   },
+   {
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com",
+    "note": "Clearer writing"
+   }
+  ]
+ },
+ "Problem Solving": {
+  "youtube": [
+   "Data structures and algorithms for beginners",
+   "How to solve coding problems"
+  ],
+  "apps": [
+   {
+    "name": "LeetCode",
+    "url": "https://leetcode.com/problemset/",
+    "note": "Daily practice problems"
+   },
+   {
+    "name": "HackerRank",
+    "url": "https://www.hackerrank.com",
+    "note": "Coding challenges"
+   },
+   {
+    "name": "NeetCode",
+    "url": "https://neetcode.io",
+    "note": "Curated problem roadmap"
+   }
+  ]
+ }
+}
